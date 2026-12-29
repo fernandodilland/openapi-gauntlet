@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: openapi-gauntlet
+abstract: "Check that an axum or tower service does what its OpenAPI document says, with generated requests and no network"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/openapi-gauntlet
+license: MIT
+version: 1.0.0
+date-released: "2026-12-29"

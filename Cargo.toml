@@ -1,0 +1,38 @@
+[package]
+name = "openapi-gauntlet"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Check that an axum or tower service does what its OpenAPI document says, with generated requests and no network"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/openapi-gauntlet"
+documentation = "https://docs.rs/openapi-gauntlet"
+readme = "README.md"
+keywords = ["openapi", "testing", "fuzzing", "axum", "tower"]
+categories = ["development-tools::testing", "web-programming::http-server"]
+exclude = [".github/", "docs/"]
+
+[dependencies]
+bytes = "1"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+http = "1"
+http-body = "1"
+http-body-util = "0.1"
+jsonschema = { version = "0.68", default-features = false }
+regex-syntax = "0.8"
+serde_json = "1"
+tower-service = "0.3"
+
+[dev-dependencies]
+axum = "0.8"
+proptest = "1"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["macros", "rt"] }
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
